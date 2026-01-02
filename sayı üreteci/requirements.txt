@@ -1,0 +1,13 @@
+# Bu proje Python standart kütüphanelerini kullanır
+# Ek paket gerekmez (Python 3.6+)
+
+# Kullanılan standart kütüphaneler:
+# - secrets (Python 3.6+)
+# - string
+# - hashlib
+# - time
+# - math
+# - typing
+
+
+
